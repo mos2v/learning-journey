@@ -3,5 +3,5 @@
 *MNIST
 *.pth
 *.zip
-*/data/*
+*data
 */models/*
